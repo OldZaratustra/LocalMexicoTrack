@@ -1,0 +1,20 @@
+{
+  "name": "my-svelte-app",
+  "version": "1.0.0",
+  "description": "A basic Svelte application",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "svelte": "^3.44.0"
+  },
+  "devDependencies": {
+    "vite": "^2.6.4",
+    "@sveltejs/vite-plugin-svelte": "^1.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "baseUrl": "src",
+    "paths": {
+      "$lib/*": ["lib/*"],
+      "$components/*": ["components/*"],
+      "$routes/*": ["routes/*"],
+      "$styles/*": ["styles/*"]
+    },
+    "allowJs": true,
+    "checkJs": false,
+    "jsx": "preserve"
+  },
+  "include": ["src/**/*", "jsconfig.json"],
+  "exclude": ["node_modules"]
+}
